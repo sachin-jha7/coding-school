@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheriyans Coding School</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="nav">
+        <div class="inline">
+            <div class="logo"></div>
+            <span class="heading" id="element"></span>
+        </div>
+        <input style="display: none;" type="checkbox" id="check">
+        <label for="check">
+            <img class="menu-btn" src="menu icon.jpg" alt="menu-img">
+        </label>
+        <div class="side-bar">
+            <label for="check">
+                <img class="cross-btn" src="cross icon.png" alt="cross-img">
+            </label>
+            <ul style="list-style-type: none;">
+                <li><a href="#">Store</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Career</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Account</a></li>
+            </ul>
+            <button class="sign-in">Sign In</button>
+        </div>
+        <div class="links">
+            <a href="#">Store</a>
+            <a href="#">Courses</a>
+            <a href="#">Career</a>
+            <a href="#">Blog</a>
+            <a href="#">Account</a>
+            <button>Sign In</button>
+        </div>
+    </div>
+    <div class="main">
+        <div class="content">
+            <div class="left">
+                <p class="script">
+                    Learn from the <span style="color: rgb(78, 238, 238);">coolest</span> coding platform of India.
+                </p>
+                <p class="story">
+                    Whether you're a beginner or a pro, we make coding fun and
+                    practical. Learn by building exciting projects, join coding
+                    challenges, and become job-ready with guidance from top mentors.
+                </p>
+                <button class="more-btn">Explore Now</button>
+            </div>
+            <div class="right">
+                <img src="coding_img.png" alt="coding-img">
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.10/typed.js"
+        integrity="sha512-tQQXRDB2wEmuJGtFrmmoFYzNTq8StA1XJrfO0OQbbTxd9G0CwaTDL6/C1y805IlvBVrMwOqob1kf6r/2U5XXVg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+        </script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['<span style="color: red;">Sheriyans</span>',
+                '<span style="color: dodgerblue;">Coding</span>',
+                '<span style="color: limegreen;">School</span>',
+                '<span style="color: red;">Sheriyans</span>'
+            ],
+            typeSpeed: 50,
+            backSpeed: 25,
+        });
+    </script>
+</body>
+
+</html>
